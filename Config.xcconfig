@@ -1,0 +1,5 @@
+// Free Apple accounts need a bundle ID nobody else has used.
+// Override both values in Local.xcconfig (ignored by git).
+PRODUCT_BUNDLE_IDENTIFIER = com.example.glassescue
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"

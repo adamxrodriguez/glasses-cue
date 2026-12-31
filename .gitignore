@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+Local.xcconfig
+# Practice recordings and transcripts stay off GitHub
+*.caf
+*.wav
+*.m4a
+App/Info.plist
