@@ -1,5 +1,6 @@
 .DS_Store
 .build/
+build/
 DerivedData/
 *.xcodeproj/
 xcuserdata/
@@ -8,4 +9,5 @@ Local.xcconfig
 *.caf
 *.wav
 *.m4a
+report*.txt
 App/Info.plist
