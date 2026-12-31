@@ -8,4 +8,5 @@ Local.xcconfig
 *.caf
 *.wav
 *.m4a
+report*.txt
 App/Info.plist
